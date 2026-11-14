@@ -27,6 +27,7 @@ Cost, observability and safety for coding agents — the unglamorous infrastruct
 
 | | |
 |---|---|
+| **[aws-org-level-risk-framework-reporting](https://github.com/andrewbakercloudscale/aws-org-level-risk-framework-reporting)** | Organisational risk across a whole AWS Organization, in four board-ready reports: Exit Risk, Multi-Region, Cloud Assurance and Outage Risk. Read-only, runs locally, one-paste install. |
 | **[cloudtorepo](https://cloudtorepo.com)** | Reverse-engineer an existing AWS estate into Terraform — with scripts, not click-ops. [Guide](https://andrewbaker.ninja/2026/03/21/reverse-engineer-aws-to-terraform-cloudtorepo-guide/) |
 | **[aws-bvr](https://github.com/andrewbakercloudscale/aws-bvr)** | AWS Business Value Ratio — cost posture auditor for product accounts. [Write-up](https://andrewbaker.ninja/2026/06/10/aws-business-value-ratio-the-cost-health-check-your-finops-team-is-missing/) |
 | **[pi2s3](https://github.com/andrewbakercloudscale/pi2s3)** | Block-level nightly backup of a Raspberry Pi to S3; restore to new hardware in one command. [Write-up](https://andrewbaker.ninja/2026/04/16/pi2s3-an-ami-for-your-raspberry-pi/) |
